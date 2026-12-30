@@ -1,0 +1,1 @@
+window.ANIMADOS=["bow01", "bow02", "bow03", "bow04", "bow05", "bow06", "bow07", "bow09", "bow10", "bow11", "bow12", "bow13", "bow18", "bow21", "bow22", "bow23", "bow25", "bow31", "pet130", "pet131", "pet1364", "pet1365", "pet1380", "wing01", "wing02", "wing03", "wing04", "wing05", "wing06", "wing07", "wing08", "wing09", "wing10"];
