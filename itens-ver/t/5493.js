@@ -1,0 +1,1 @@
+S(5493,0,"data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAQCdASoIAAgAAMASJbACdAEOurocAAD++buBsaiq/wVEnnUKqUOQXPdX/8xLxbwQ+p8bia7Ag+ZcYM9r3ikbUrN7t/KB///LWXB/uA+ft1sPf/+Fcdb/sQf/+W0u35ORP4ILSXMrdBgA")

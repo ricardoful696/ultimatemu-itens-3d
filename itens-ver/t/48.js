@@ -1,0 +1,1 @@
+S(48,0,"data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACwBgCdASogAEAAPjEYikOiIaESBSQgAwSxgFqEtoBhe9q7TG6pl9rk+90pkp3+zi6SCvncg0MoizUgg6D+AAD+/OlmIh7Hhaq4ajbvts/7/+xm//3S3/+xm+7837Gb1mrZBbvOVyqwbQAceOkhjqtind/WNJg21mEt39u5S4COwCySdACYIu/zIzQBseDrUiEyAKnfZ+Ci9ORWMGramMjjTUWuq/KIjQtr68qm4T4K85U4izZ2yrADH+JlF/ZVRG+Zyc4kcrO3J3tHdgqv20Rgc0UBSy6woAA=")
